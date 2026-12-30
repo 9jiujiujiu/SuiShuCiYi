@@ -39,13 +39,9 @@
 
 ## 直接使用
 
-打包好的成品在：
+到本仓库的 **Releases** 页面下载 `SuiShuCiYi-v1.0-win64.zip`（约 84 MB），解压后双击 `随输词译.exe` 即可。源码仓库不包含 `dist\` 构建产物，本地重新打包后成品位于 `dist\随输词译\随输词译.exe`（见 `packaging/build.ps1`）。
 
-```
-dist\随输词译\随输词译.exe
-```
-
-双击即可（桌面「随输词译」快捷方式已创建，也可在设置界面里开关）。首次运行会注册开机自启（可在托盘菜单或设置界面关闭），配置保存在 `%APPDATA%\SuiShuCiYi\config.json`，日志在 `%APPDATA%\SuiShuCiYi\app.log`。详细用法见 `dist\随输词译\使用说明.md`（与本项目 `使用说明.md` 相同）。
+双击即可（桌面「随输词译」快捷方式已创建，也可在设置界面里开关）。首次运行会注册开机自启（可在托盘菜单或设置界面关闭），配置保存在 `%APPDATA%\SuiShuCiYi\config.json`，日志在 `%APPDATA%\SuiShuCiYi\app.log`。详细用法见 `使用说明.md`。
 
 系统要求：Windows 10 1903+ / Windows 11，64 位。
 
