@@ -1,0 +1,10 @@
+# 构建产物（成品见 GitHub Releases）
+/dist/
+/build/
+*.spec
+
+# 本地运行产物
+__pycache__/
+*.pyc
+*.pyo
+*.log
